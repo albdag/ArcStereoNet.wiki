@@ -1,4 +1,4 @@
-# Installation for ArcGIS Desktop (ArcMap) users
+# Installation for ArcGIS Desktop (ArcMap)
  1. Download [*ArcStereoNet*](https://github.com/albdag/ArcStereoNet/releases/latest) toolbox.
  2. Copy the toolbox file "ArcStereoNet.pyt" located in the **"src"** folder and paste it inside ArcGIS® toolboxes folder. By default, the full path is:\
     `"C:/Program Files (x86)/ArcGis/Desktop10.x/ArcToolbox/Toolboxes"`.
