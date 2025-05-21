@@ -6,8 +6,8 @@
 
 ***
 
-- Installation
-- Preparing Your Data
-- Stereoplots
-- Rose Diagrams
-- Graph To Hyperlink
+- [Installation](https://github.com/albdag/ArcStereoNet/wiki/1.-Installation)
+- [Preparing Your Data](https://github.com/albdag/ArcStereoNet/wiki/2.-Preparing-Your-Data)
+- [Stereoplots](https://github.com/albdag/ArcStereoNet/wiki/3.-Stereoplots)
+- [Rose Diagrams](https://github.com/albdag/ArcStereoNet/wiki/4.-Rose-Diagrams)
+- [Graph To Hyperlink](https://github.com/albdag/ArcStereoNet/wiki/5.-Graph-To-Hyperlink)
